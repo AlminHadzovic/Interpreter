@@ -1,0 +1,12 @@
+#pragma once
+#include "EchoCommand.h"
+#include "DateCommand.h"
+#include "TimeCommand.h"
+#include "TouchCommand.h"
+#include "WcCommand.h"
+#include "PromptCommand.h"
+#include "TruncateCommand.h"
+#include "RmCommand.h"
+#include "BatchCommand.h"
+#include "HeadCommand.h"
+#include "TrCommand.h"
